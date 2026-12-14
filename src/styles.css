@@ -1,0 +1,125 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 6px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary-dark: var(--primary-dark);
+  --color-primary-soft: var(--primary-soft);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-destructive-soft: var(--destructive-soft);
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-warning: var(--warning);
+  --color-warning-soft: var(--warning-soft);
+  --color-info: var(--info);
+  --color-info-soft: var(--info-soft);
+  --color-neutral-soft: var(--neutral-soft);
+  --color-neutral-strong: var(--neutral-strong);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-ring-offset-background: var(--background);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --shadow-card: var(--shadow-card);
+  --shadow-raised: var(--shadow-raised);
+}
+
+:root {
+  --radius: 0.75rem;
+  --background: #F7FAFC;
+  --foreground: oklch(0.278 0.034 255.8);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.278 0.034 255.8);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.278 0.034 255.8);
+  --primary: #1E7FC2;
+  --primary-foreground: oklch(1 0 0);
+  --primary-dark: #155E94;
+  --primary-soft: #E6F2FA;
+  --secondary: #E6F2FA;
+  --secondary-foreground: #155E94;
+  --muted: oklch(0.966 0.005 258.3);
+  --muted-foreground: oklch(0.544 0.035 265.1);
+  --accent: #E6F2FA;
+  --accent-foreground: #155E94;
+  --destructive: oklch(0.637 0.21 28.5);
+  --destructive-foreground: oklch(1 0 0);
+  --destructive-soft: oklch(0.972 0.012 23.7);
+  --success: #12B76A;
+  --success-soft: oklch(0.979 0.022 160.2);
+  --warning: oklch(0.747 0.17 62.1);
+  --warning-soft: oklch(0.985 0.02 91.6);
+  --info: #6366F1;
+  --info-soft: #EEF2FF;
+  --neutral-soft: oklch(0.966 0.005 258.3);
+  --neutral-strong: oklch(0.369 0.038 260.5);
+  --border: oklch(0.933 0.005 197.1);
+  --input: oklch(0.905 0.008 197.1);
+  --ring: #1E7FC2;
+  --chart-1: #1E7FC2;
+  --chart-2: #6366F1;
+  --chart-3: #12B76A;
+  --chart-4: oklch(0.747 0.17 62.1);
+  --chart-5: oklch(0.637 0.21 28.5);
+  --sidebar: oklch(1 0 0);
+  --sidebar-foreground: oklch(0.278 0.034 255.8);
+  --sidebar-primary: #1E7FC2;
+  --sidebar-primary-foreground: oklch(1 0 0);
+  --sidebar-accent: #E6F2FA;
+  --sidebar-accent-foreground: #155E94;
+  --sidebar-border: oklch(0.933 0.005 197.1);
+  --sidebar-ring: #1E7FC2;
+  --shadow-card: 0 1px 2px 0 oklch(0.278 0.034 255.8 / 0.05);
+  --shadow-raised: 0 12px 32px -12px oklch(0.278 0.034 255.8 / 0.16);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+  html {
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-feature-settings: "cv11", "ss01";
+  }
+}
